@@ -1,0 +1,71 @@
+[gd_scene format=3 uid="uid://dkjo2x1r77kb8"]
+
+[ext_resource type="Texture2D" uid="uid://wtt764c51j3b" path="res://img/person/gabe-idle-run.png" id="1_q5h7v"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_lthiu"]
+atlas = ExtResource("1_q5h7v")
+region = Rect2(0, 0, 24, 24)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_dqv2q"]
+atlas = ExtResource("1_q5h7v")
+region = Rect2(24, 0, 24, 24)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_3dy2k"]
+atlas = ExtResource("1_q5h7v")
+region = Rect2(48, 0, 24, 24)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_bc7uf"]
+atlas = ExtResource("1_q5h7v")
+region = Rect2(72, 0, 24, 24)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_rlf03"]
+atlas = ExtResource("1_q5h7v")
+region = Rect2(96, 0, 24, 24)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_y6v5g"]
+atlas = ExtResource("1_q5h7v")
+region = Rect2(120, 0, 24, 24)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_62opy"]
+atlas = ExtResource("1_q5h7v")
+region = Rect2(144, 0, 24, 24)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_m836e"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_lthiu")
+}],
+"loop": 1,
+"name": &"stand",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_dqv2q")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_3dy2k")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_bc7uf")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_rlf03")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_y6v5g")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_62opy")
+}],
+"loop": 1,
+"name": &"walk",
+"speed": 5.0
+}]
+
+[node name="Gabe" type="Area2D" unique_id=1343469023]
+
+[node name="MainGabeSprite" type="AnimatedSprite2D" parent="." unique_id=81359809]
+sprite_frames = SubResource("SpriteFrames_m836e")
+animation = &"stand"
