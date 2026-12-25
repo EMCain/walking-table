@@ -64,8 +64,13 @@ animations = [{
 "speed": 5.0
 }]
 
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_q5h7v"]
+
 [node name="Gabe" type="Area2D" unique_id=1343469023]
 
 [node name="MainGabeSprite" type="AnimatedSprite2D" parent="." unique_id=81359809]
 sprite_frames = SubResource("SpriteFrames_m836e")
 animation = &"stand"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1196084393]
+shape = SubResource("RectangleShape2D_q5h7v")
